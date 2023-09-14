@@ -21,8 +21,9 @@ Some of the topics that are included in this demo are
 * Deserialize into a POJO Object
 
 # To execute the tests 
-To run each test simply run as testing test - run a testng test – or create a testng.xml with the detailed filters within it - ensure it points to the correct path..
-<configuration>
-  <suiteXmlFiles>							<suiteXmlFile>src/test/resources/testng.xml</suiteXmlFile>
-  </suiteXmlFiles>
-</configuration>
+To run each test simply run as testing test - run a testng test – or create a testng.xml with the detailed filters within it - ensure it points to the correct path .. like below
+`<configuration>`
+  `<suiteXmlFiles>							`
+    `<suiteXmlFile>src/test/resources/testng.xml</suiteXmlFile>`
+  `</suiteXmlFiles>`
+`</configuration>`
