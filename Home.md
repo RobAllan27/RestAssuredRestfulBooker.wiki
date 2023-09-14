@@ -6,11 +6,17 @@ This is basic demo project of Rest assured testing - suighe Restful booking web 
 This repo is an example of REST assured testing. The far end service that this is calling is running here. The sample web resource that has been used is as here - [Restful Booker URL](https://restful-booker.herokuapp.com)
 Some of the topics that are included in this demo are
 * Use of full set of methods
+   * GET
+   * POST
+   * PUT
+   * PATCH
+   * DELETE
+
 >  o	GET
->  o	POST
->  o	PUT
->  o	PATCH
->  o	Delete
+* > 1. >  o	POST
+* > 1. >  o	PUT
+* > 1. >  o	PATCH
+* > 1. >  o	Delete
 * Basic authentication
 * JSON and XML message bodies
 * Use of Request Specification
