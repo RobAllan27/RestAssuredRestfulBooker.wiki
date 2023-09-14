@@ -11,12 +11,6 @@ Some of the topics that are included in this demo are
    * PUT
    * PATCH
    * DELETE
-
->  o	GET
-* > 1. >  o	POST
-* > 1. >  o	PUT
-* > 1. >  o	PATCH
-* > 1. >  o	Delete
 * Basic authentication
 * JSON and XML message bodies
 * Use of Request Specification
